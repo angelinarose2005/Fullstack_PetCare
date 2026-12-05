@@ -2,7 +2,7 @@
 const express = require("express");
 const router = express.Router();
 
-const Pet = require("../models/Pet");
+const Pet = require("../models/pet");
 
 console.log("PET ROUTES LOADED!");
 
